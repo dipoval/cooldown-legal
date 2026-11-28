@@ -1,7 +1,7 @@
 # Política de Privacidad — Cooldown
 
-**Última actualización:** 28 de julio de 2026
-**Aplica desde la versión:** 1.3.2
+**Última actualización:** 28 de noviembre de 2026
+**Aplica desde la versión:** 1.3.5
 
 ## 1. Quiénes somos
 
@@ -10,61 +10,60 @@ Contacto: dipova.25@gmail.com
 
 ## 2. Resumen en una línea
 
-No sabemos quién eres. No hay que crear una cuenta, no pedimos tu correo ni tu
-RUT, y no podemos vincular el uso de la app contigo. Sí medimos, de forma
-anónima, **cómo** se usa Cooldown, para saber qué mejorar.
+No sabemos quién eres y tampoco medimos cómo usas la app. No hay cuentas, no
+pedimos tu correo ni tu RUT, y Cooldown no envía datos de uso a nadie: todo
+queda en tu teléfono.
 
 ## 3. Datos que quedan en tu teléfono
 
-Todo lo que ingresas para calcular tu BAC se guarda **solo en tu dispositivo** y
-nunca se transmite:
+Todo lo que ingresas se guarda **solo en tu dispositivo** y nunca se transmite:
 
 - Peso, altura, edad y estado alimentario
 - Los tragos que registras y los horarios de tu sesión
 - Los resultados estimados
+- Para qué usas la app (antes de salir, carreteando o al día siguiente), que
+  solo sirve para dejarte el formulario listo
 
 El cálculo del alcohol en sangre se hace **completamente sin conexión**, dentro
 de la app. No se consulta ningún servidor para estimarlo.
 
-## 4. Métricas anónimas de uso
+## 4. No medimos tu uso
 
-Para entender cómo se usa Cooldown y decidir qué mejorar, recopilamos
-estadísticas **anónimas**:
+Desde la versión 1.3.5, Cooldown **no tiene analítica ni tracking**: no
+registra cuándo abres la app, qué tragos anotas ni qué resultado te dio, y no
+le asigna ningún código a tu instalación.
 
-| Qué medimos | Para qué |
-|---|---|
-| Cuándo abres la app y cada cuánto vuelves | Saber si la app resulta útil o se abandona |
-| En qué momento la usas: antes de salir, mientras tomas, o al día siguiente | Es la pregunta central: ¿para qué sirve Cooldown en la vida real? |
-| Cantidad y tipo de tragos que registras (cerveza, vino, destilado, etc.) | Entender patrones de consumo reales, no supuestos |
-| El rango de BAC alcanzado (bajo / medio / alto) | Dimensionar los escenarios que la app debe cubrir bien |
-| La versión de la app | Distinguir problemas de una versión puntual |
+Las versiones 1.3.2 a 1.3.4 enviaban a PostHog estadísticas de uso asociadas a
+un código aleatorio de instalación (por ejemplo, el contexto de uso, la
+cantidad y el tipo de tragos y el rango de BAC). Como cualquier servidor,
+PostHog también recibía la dirección IP de la conexión. Esos datos ya fueron
+eliminados (ver la sección 5). Al actualizar, la app borra de tu teléfono los
+restos de esa medición: la cola de eventos pendientes y el código de
+instalación.
 
-### Cómo se mantienen anónimas
+### Estadísticas de Google Play
 
-A tu instalación se le asigna un **código aleatorio** generado en tu propio
-teléfono. Ese código:
-
-- **No deriva** de tu nombre, correo, RUT, número de teléfono, ni de
-  identificadores del equipo (IMEI, dirección MAC, ID de publicidad).
-- **No permite** identificarte ni cruzar tu actividad con otras aplicaciones.
-- **Desaparece** si desinstalas la app o usas "Borrar todos mis datos". El
-  siguiente código no tiene ninguna relación con el anterior.
-
-Sirve únicamente para no contar diez veces a la misma persona.
+Como cualquier app distribuida por Google Play, Google puede recopilar por su
+cuenta estadísticas agregadas (por ejemplo, número de instalaciones o fallas de
+la app) y mostrárnoslas sin datos que te identifiquen. Ese tratamiento lo hace
+Google bajo su propia política de privacidad: https://policies.google.com/privacy
 
 ## 5. Con quién se comparten
 
-Las métricas anónimas se procesan con **PostHog** (PostHog Inc.), un servicio de
-analítica de producto que actúa por cuenta nuestra. Su política está en
-https://posthog.com/privacy
-
-Fuera de eso:
+Con nadie: la app no envía tus datos a terceros.
 
 - **No vendemos** tus datos.
-- **No los compartimos** con anunciantes ni con corredores de datos.
+- **No los compartimos** con anunciantes, servicios de analítica ni corredores
+  de datos.
 - **No hay publicidad** en la aplicación.
 - **No se usan** para perfilamiento, puntuación crediticia, seguros ni ninguna
   decisión que te afecte.
+
+Las estadísticas recibidas de versiones anteriores a través de PostHog
+(PostHog Inc.) se eliminaron, junto con el proyecto completo, el 28 de
+noviembre de 2026. Si todavía tienes una versión anterior instalada, sus
+envíos ya no llegan a ningún proyecto; actualiza para que tampoco salgan de tu
+teléfono.
 
 ## 6. Permisos que la app NO pide
 
@@ -75,24 +74,23 @@ fotos, ni al almacenamiento de tu teléfono.
 
 - **Ver qué se recopila:** la pantalla *Privacidad* dentro de la app describe
   siempre el estado real de esa versión.
-- **Borrar todo:** en *Configuración → Borrar todos mis datos* se elimina tu
-  perfil, tu historial y el código aleatorio de instalación. Después de eso tu
-  teléfono es indistinguible de una instalación nueva.
+- **Borrar todo:** en *Configuración → Borrar todos mis datos* se eliminan tu
+  perfil, tu historial y tus preferencias. Como todo vive en tu teléfono, eso
+  es todo lo que hay. Desinstalar la app también lo borra.
 - **Consultar o reclamar:** escríbenos a dipova.25@gmail.com
 
 ### Marco legal
 
-En Chile rige hoy la **Ley N° 19.628** sobre Protección de la Vida Privada, y a
-partir del **1 de diciembre de 2026** entra en vigencia la **Ley N° 21.719**, que
-la reemplaza y amplía los derechos de las personas (acceso, rectificación,
-cancelación, oposición y portabilidad). Cooldown se ajusta a ambas.
+En Chile rige la **Ley N° 19.628** sobre Protección de la Vida Privada. La
+**Ley N° 21.719**, que la reemplaza y amplía los derechos de las personas
+(acceso, rectificación, supresión, oposición y portabilidad), entrará en
+vigencia el **15 de octubre de 2027**, según lo dispuesto por la **Ley N°
+21.855**. Cooldown se ajusta a ambas.
 
-Puedes solicitarnos información sobre el tratamiento de tus datos escribiendo al
-correo de contacto. Ten presente una limitación real: como las métricas son
-anónimas, **no podemos localizar los registros de una persona específica** — no
-existe forma de vincularlos contigo. Los datos que sí te pertenecen de manera
-identificable están todos en tu teléfono, bajo tu control directo, y los puedes
-borrar desde la app en cualquier momento sin pedirnos permiso.
+Puedes escribirnos al correo de contacto para cualquier consulta. Ten presente
+que no guardamos datos tuyos en ningún servidor: lo que la app sabe de ti está
+en tu teléfono, bajo tu control, y lo puedes borrar desde la app cuando
+quieras.
 
 ## 8. Menores de edad
 
@@ -101,22 +99,26 @@ recopilamos intencionalmente información de menores.
 
 ## 9. Retención
 
-Las métricas anónimas se conservan mientras sean útiles para mejorar la app. Los
-datos que están en tu teléfono permanecen ahí hasta que los borres tú o
-desinstales la aplicación.
+Los datos que están en tu teléfono permanecen ahí hasta que los borres tú o
+desinstales la aplicación. No conservamos datos de uso en servidores propios ni
+de terceros.
 
 ## 10. Esto no es un dispositivo médico
 
 Cooldown entrega una **estimación orientativa** basada en modelos científicos, no
 una medición real de alcoholemia. No reemplaza un alcoholímetro, una evaluación
 clínica ni el criterio de la autoridad. No la uses para decidir si puedes
-conducir.
+conducir: el único nivel seguro para manejar es 0.
 
 ## 11. Cambios a esta política
 
 Cualquier cambio se publicará en esta misma página con la fecha actualizada. Si
 el cambio afecta de forma significativa qué datos se recopilan, se avisará dentro
 de la aplicación.
+
+Si en el futuro quisiéramos volver a medir algo, o agregar funciones con cuenta
+de usuario, lo haríamos solo con tu **consentimiento previo y explícito** dentro
+de la app, y actualizaríamos esta política antes de hacerlo.
 
 ## 12. Contacto
 
