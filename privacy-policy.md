@@ -1,7 +1,7 @@
 # Política de Privacidad — Cooldown
 
-**Última actualización:** 28 de noviembre de 2026
-**Aplica desde la versión:** 1.3.5
+**Última actualización:** 29 de noviembre de 2026
+**Aplica desde la versión:** 1.3.5 (la sección «Compras», desde la 1.4.0)
 
 ## 1. Quiénes somos
 
@@ -64,6 +64,17 @@ Las estadísticas recibidas de versiones anteriores a través de PostHog
 noviembre de 2026. Si todavía tienes una versión anterior instalada, sus
 envíos ya no llegan a ningún proyecto; actualiza para que tampoco salgan de tu
 teléfono.
+
+### Compras (Cooldown Plus)
+
+Desde la versión 1.4.0 puedes suscribirte a Cooldown Plus, que es opcional. El
+pago lo procesa **Google Play** bajo su propia política de privacidad: Cooldown
+no recibe tu nombre, tu correo ni los datos de tu tarjeta. Para saber si tienes
+la suscripción activa, la app le pregunta a Google Play desde tu teléfono (usa
+el permiso de compras de Google Play) y guarda solo el resultado —activo o no, y
+cuándo se revisó— en tu dispositivo. Ese dato no se envía a ningún servidor de
+Cooldown. Condiciones de la suscripción:
+https://dipoval.github.io/cooldown-legal/terminos-cooldown-plus
 
 ## 6. Permisos que la app NO pide
 
