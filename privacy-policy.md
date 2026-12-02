@@ -1,7 +1,7 @@
 # Política de Privacidad — Cooldown
 
-**Última actualización:** 29 de noviembre de 2026
-**Aplica desde la versión:** 1.3.5 (la sección «Compras», desde la 1.4.0)
+**Última actualización:** 1 de diciembre de 2026
+**Aplica desde la versión:** 1.3.5 (la sección «Compras», desde la 1.4.0; el «sexo para el cálculo», desde la versión que incluya la recalibración del cálculo)
 
 ## 1. Quiénes somos
 
@@ -19,6 +19,9 @@ queda en tu teléfono.
 Todo lo que ingresas se guarda **solo en tu dispositivo** y nunca se transmite:
 
 - Peso, altura, edad y estado alimentario
+- Sexo para el cálculo (opcional): solo sirve para elegir la fórmula con que se
+  estima el alcohol en sangre. Si no lo indicas, se usa la fórmula de mujer. Lo
+  puedes cambiar o dejar sin responder cuando quieras, y no sale de tu teléfono
 - Los tragos que registras y los horarios de tu sesión
 - Los resultados estimados
 - Para qué usas la app (antes de salir, carreteando o al día siguiente), que
