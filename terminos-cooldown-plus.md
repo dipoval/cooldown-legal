@@ -1,6 +1,6 @@
 # Términos de Cooldown Plus
 
-**Última actualización:** 29 de noviembre de 2026
+**Última actualización:** 8 de diciembre de 2026
 **Aplica desde la versión:** 1.4.0
 
 ## 1. Qué es Cooldown Plus
@@ -18,8 +18,8 @@ Contacto: dipova.25@gmail.com
   más recientes).
 - **Tendencias:** cuánto tomaste por semana y por mes, y cuánto tardaste en
   recuperarte.
-- **Planificador «llegar recuperado»:** a qué hora terminar para llegar con
-  energía a un compromiso del día siguiente.
+- **Planificador «llegar recuperado»:** a qué hora empezar y terminar para
+  llegar con energía a un compromiso del día siguiente.
 
 Podemos mejorar estas funciones con el tiempo. Lo que se describe en la pantalla
 de Cooldown Plus al momento de suscribirte es lo que incluye tu suscripción.
@@ -59,7 +59,7 @@ Protección de los Derechos de los Consumidores.
 
 Cooldown Plus queda asociado a tu cuenta de Google Play. Si cambias de teléfono
 o reinstalas la app con la misma cuenta, usa *Restaurar compras* (en Cooldown
-Plus o en Configuración).
+Plus o en Ajustes).
 
 Tu historial vive solo en tu teléfono: hoy no se traspasa a un teléfono nuevo.
 
@@ -74,7 +74,7 @@ la [Política de Privacidad](https://dipoval.github.io/cooldown-legal/privacy-po
 
 Cooldown Plus no cambia lo que es Cooldown: una **estimación orientativa**, no
 una medición real de alcoholemia ni una herramienta médica o legal. El
-planificador te sugiere a qué hora terminar para llegar recuperado; no te dice
+planificador te sugiere a qué hora empezar y terminar para llegar recuperado; no te dice
 cuánto puedes tomar. Si vas a manejar, el único nivel seguro es 0.
 
 ## 9. Quién puede suscribirse

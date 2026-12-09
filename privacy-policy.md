@@ -1,7 +1,7 @@
 # Política de Privacidad — Cooldown
 
-**Última actualización:** 1 de diciembre de 2026
-**Aplica desde la versión:** 1.3.5 (la sección «Compras», desde la 1.4.0; el «sexo para el cálculo», desde la versión que incluya la recalibración del cálculo)
+**Última actualización:** 8 de diciembre de 2026
+**Aplica desde la versión:** 1.3.5 (la sección «Compras» y el «sexo para el cálculo», desde la 1.4.0)
 
 ## 1. Quiénes somos
 
@@ -88,7 +88,7 @@ fotos, ni al almacenamiento de tu teléfono.
 
 - **Ver qué se recopila:** la pantalla *Privacidad* dentro de la app describe
   siempre el estado real de esa versión.
-- **Borrar todo:** en *Configuración → Borrar todos mis datos* se eliminan tu
+- **Borrar todo:** en *Ajustes → Borrar todos mis datos* se eliminan tu
   perfil, tu historial y tus preferencias. Como todo vive en tu teléfono, eso
   es todo lo que hay. Desinstalar la app también lo borra.
 - **Consultar o reclamar:** escríbenos a dipova.25@gmail.com
