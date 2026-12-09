@@ -16,8 +16,8 @@ Contacto: dipova.25@gmail.com
 
 - **Historial completo:** todos tus cooldowns del último año (sin Plus ves los 2
   más recientes).
-- **Tendencias:** cuánto tomaste por semana y por mes, y cuánto tardaste en
-  recuperarte.
+- **Tendencias:** cuánto tomaste por semana y en las últimas 4 semanas, y cuánto
+  tardaste en recuperarte.
 - **Planificador «llegar recuperado»:** a qué hora empezar y terminar para
   llegar con energía a un compromiso del día siguiente.
 
