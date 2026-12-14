@@ -1,7 +1,7 @@
 # Política de Privacidad — Cooldown
 
-**Última actualización:** 29 de noviembre de 2026
-**Aplica desde la versión:** 1.3.5 (la sección «Compras», desde la 1.4.0)
+**Última actualización:** 10 de diciembre de 2026
+**Aplica desde la versión:** 1.3.5 (la sección «Compras», la «fórmula para el cálculo» y los «Recordatorios», desde la 1.4.0)
 
 ## 1. Quiénes somos
 
@@ -19,6 +19,11 @@ queda en tu teléfono.
 Todo lo que ingresas se guarda **solo en tu dispositivo** y nunca se transmite:
 
 - Peso, altura, edad y estado alimentario
+- Fórmula para el cálculo (masculina o femenina, si la eliges): solo sirve para
+  estimar el agua de tu cuerpo, que cambia cuánto sube el alcohol; no pregunta
+  por tu identidad. Si no eliges, se usa la fórmula femenina, que es la más
+  prudente. La puedes cambiar o dejar sin responder cuando quieras, y no sale de
+  tu teléfono
 - Los tragos que registras y los horarios de tu sesión
 - Los resultados estimados
 - Para qué usas la app (antes de salir, carreteando o al día siguiente), que
@@ -76,6 +81,15 @@ cuándo se revisó— en tu dispositivo. Ese dato no se envía a ningún servido
 Cooldown. Condiciones de la suscripción:
 https://dipoval.github.io/cooldown-legal/terminos-cooldown-plus
 
+### Recordatorios (Cooldown Plus)
+
+Si activas los recordatorios de un plan, tu teléfono programa avisos locales (la
+hora de cortar y la hora en que estarías recuperado). Para mostrarlos, la app te
+pide el permiso de notificaciones de Android, y puedes negarlo o quitarlo cuando
+quieras desde los ajustes del teléfono. Los avisos se programan y se muestran en
+tu teléfono: no se envía nada a ningún servidor, no usamos notificaciones
+enviadas desde internet y los avisos no llevan cifras de alcohol.
+
 ## 6. Permisos que la app NO pide
 
 Cooldown no accede a tu ubicación, cámara, micrófono, contactos, calendario,
@@ -85,7 +99,7 @@ fotos, ni al almacenamiento de tu teléfono.
 
 - **Ver qué se recopila:** la pantalla *Privacidad* dentro de la app describe
   siempre el estado real de esa versión.
-- **Borrar todo:** en *Configuración → Borrar todos mis datos* se eliminan tu
+- **Borrar todo:** en *Ajustes → Borrar todos mis datos* se eliminan tu
   perfil, tu historial y tus preferencias. Como todo vive en tu teléfono, eso
   es todo lo que hay. Desinstalar la app también lo borra.
 - **Consultar o reclamar:** escríbenos a dipova.25@gmail.com
