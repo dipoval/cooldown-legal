@@ -18,8 +18,8 @@ Contacto: dipova.25@gmail.com
   más recientes).
 - **Tendencias:** cuánto tomaste por semana y en las últimas 4 semanas, y cuánto
   tardaste en recuperarte.
-- **Planificador «llegar recuperado»:** cuánto y hasta qué hora tomar para llegar
-  recuperado a un compromiso, o si llegas con el plan que ya tienes.
+- **Mi plan «llegar recuperado»:** cuánto y hasta qué hora tomar para llegar
+  recuperado a un compromiso, y su seguimiento en el contador.
 - **Recordatorios:** avisos en tu teléfono de la hora de cortar y de cuándo
   estarías recuperado.
 
@@ -76,7 +76,7 @@ la [Política de Privacidad](https://dipoval.github.io/cooldown-legal/privacy-po
 
 Cooldown Plus no cambia lo que es Cooldown: una **estimación orientativa**, no
 una medición real de alcoholemia ni una herramienta médica o legal. El
-planificador estima un máximo para llegar recuperado a tu compromiso; no es un
+plan estima un máximo para llegar recuperado a tu compromiso; no es un
 nivel seguro ni una recomendación de tomar. Si vas a manejar, el único nivel
 seguro es 0.
 

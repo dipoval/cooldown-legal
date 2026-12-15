@@ -1,7 +1,7 @@
 # Política de Privacidad — Cooldown
 
 **Última actualización:** 10 de diciembre de 2026
-**Aplica desde la versión:** 1.3.5 (la sección «Compras», la «fórmula para el cálculo» y los «Recordatorios», desde la 1.4.0)
+**Aplica desde la versión:** 1.3.5 (la sección «Compras», la «fórmula para el cálculo», los «Recordatorios» y la hora de cada trago, desde la 1.4.0)
 
 ## 1. Quiénes somos
 
@@ -24,7 +24,9 @@ Todo lo que ingresas se guarda **solo en tu dispositivo** y nunca se transmite:
   por tu identidad. Si no eliges, se usa la fórmula femenina, que es la más
   prudente. La puedes cambiar o dejar sin responder cuando quieras, y no sale de
   tu teléfono
-- Los tragos que registras y los horarios de tu sesión
+- Los tragos que registras, con la hora de cada uno, y los horarios de tu sesión
+  (la sesión queda guardada aunque cierres la app, hasta que termina)
+- Los planes que armas en «Mi plan» (Cooldown Plus) y cuál estás siguiendo
 - Los resultados estimados
 - Para qué usas la app (antes de salir, carreteando o al día siguiente), que
   solo sirve para dejarte el formulario listo
@@ -84,7 +86,8 @@ https://dipoval.github.io/cooldown-legal/terminos-cooldown-plus
 ### Recordatorios (Cooldown Plus)
 
 Si activas los recordatorios de un plan, tu teléfono programa avisos locales (la
-hora de cortar y la hora en que estarías recuperado). Para mostrarlos, la app te
+hora de cortar y la hora en que estarías recuperado). Mientras sigues el plan, esas
+horas se recalculan en tu teléfono con lo que vas anotando. Para mostrarlos, la app te
 pide el permiso de notificaciones de Android, y puedes negarlo o quitarlo cuando
 quieras desde los ajustes del teléfono. Los avisos se programan y se muestran en
 tu teléfono: no se envía nada a ningún servidor, no usamos notificaciones
