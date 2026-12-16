@@ -1,7 +1,7 @@
 # Política de Privacidad — Cooldown
 
-**Última actualización:** 10 de diciembre de 2026
-**Aplica desde la versión:** 1.3.5 (la sección «Compras», la «fórmula para el cálculo», los «Recordatorios» y la hora de cada trago, desde la 1.4.0)
+**Última actualización:** 16 de diciembre de 2026
+**Aplica desde la versión:** 1.3.5 (la sección «Compras», la «fórmula para el cálculo», los avisos de tus planes y la hora de cada trago, desde la 1.4.0)
 
 ## 1. Quiénes somos
 
@@ -26,10 +26,20 @@ Todo lo que ingresas se guarda **solo en tu dispositivo** y nunca se transmite:
   tu teléfono
 - Los tragos que registras, con la hora de cada uno, y los horarios de tu sesión
   (la sesión queda guardada aunque cierres la app, hasta que termina)
-- Los planes que armas en «Mi plan» (Cooldown Plus) y cuál estás siguiendo
+- El historial de tus noches del último año: los tragos con su hora y el perfil
+  (peso, altura, edad, fórmula y comida) con que se calculó cada una, para que
+  puedas abrirlas y volver a ver su resumen
+- Lo que estabas anotando si saliste sin terminar, por unas horas
+- Los planes que armas en «Planes» (Cooldown Plus) y cuál estás siguiendo
 - Los resultados estimados
 - Para qué usas la app (antes de salir, carreteando o al día siguiente), que
   solo sirve para dejarte el formulario listo
+
+Desde la versión 1.4.0, estos datos **no entran en la copia de seguridad de
+Google ni en el traspaso a otro teléfono**. Si cambias de teléfono o desinstalas
+la app, partes de cero. En versiones anteriores, si tenías activada la copia de
+seguridad de Android, tu teléfono podía incluirlos en tu propia cuenta de Google;
+Cooldown nunca tuvo acceso a esa copia.
 
 El cálculo del alcohol en sangre se hace **completamente sin conexión**, dentro
 de la app. No se consulta ningún servidor para estimarlo.
@@ -83,9 +93,9 @@ cuándo se revisó— en tu dispositivo. Ese dato no se envía a ningún servido
 Cooldown. Condiciones de la suscripción:
 https://dipoval.github.io/cooldown-legal/terminos-cooldown-plus
 
-### Recordatorios (Cooldown Plus)
+### Avisos de tus planes (Cooldown Plus)
 
-Si activas los recordatorios de un plan, tu teléfono programa avisos locales (la
+Si activas los avisos de un plan, tu teléfono programa avisos locales (la
 hora de cortar y la hora en que estarías recuperado). Mientras sigues el plan, esas
 horas se recalculan en tu teléfono con lo que vas anotando. Para mostrarlos, la app te
 pide el permiso de notificaciones de Android, y puedes negarlo o quitarlo cuando
@@ -103,7 +113,8 @@ fotos, ni al almacenamiento de tu teléfono.
 - **Ver qué se recopila:** la pantalla *Privacidad* dentro de la app describe
   siempre el estado real de esa versión.
 - **Borrar todo:** en *Ajustes → Borrar todos mis datos* se eliminan tu
-  perfil, tu historial y tus preferencias. Como todo vive en tu teléfono, eso
+  perfil, tu historial, tus planes y tus preferencias. También puedes borrar una
+  noche o un plan por separado. Como todo vive en tu teléfono, eso
   es todo lo que hay. Desinstalar la app también lo borra.
 - **Consultar o reclamar:** escríbenos a dipova.25@gmail.com
 

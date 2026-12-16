@@ -1,6 +1,6 @@
 # Términos de Cooldown Plus
 
-**Última actualización:** 10 de diciembre de 2026
+**Última actualización:** 16 de diciembre de 2026
 **Aplica desde la versión:** 1.4.0
 
 ## 1. Qué es Cooldown Plus
@@ -18,9 +18,9 @@ Contacto: dipova.25@gmail.com
   más recientes).
 - **Tendencias:** cuánto tomaste por semana y en las últimas 4 semanas, y cuánto
   tardaste en recuperarte.
-- **Mi plan «llegar recuperado»:** cuánto y hasta qué hora tomar para llegar
+- **Planes para llegar recuperado:** cuánto y hasta qué hora tomar para llegar
   recuperado a un compromiso, y su seguimiento en el contador.
-- **Recordatorios:** avisos en tu teléfono de la hora de cortar y de cuándo
+- **Avisos:** avisos en tu teléfono de la hora de cortar y de cuándo
   estarías recuperado.
 
 Podemos mejorar estas funciones con el tiempo. Lo que se describe en la pantalla
