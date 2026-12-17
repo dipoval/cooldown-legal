@@ -1,6 +1,6 @@
 # Política de Privacidad — Cooldown
 
-**Última actualización:** 16 de diciembre de 2026
+**Última actualización:** 17 de diciembre de 2026
 **Aplica desde la versión:** 1.3.5 (la sección «Compras», la «fórmula para el cálculo», los avisos de tus planes y la hora de cada trago, desde la 1.4.0)
 
 ## 1. Quiénes somos
@@ -28,12 +28,23 @@ Todo lo que ingresas se guarda **solo en tu dispositivo** y nunca se transmite:
   (la sesión queda guardada aunque cierres la app, hasta que termina)
 - El historial de tus noches del último año: los tragos con su hora y el perfil
   (peso, altura, edad, fórmula y comida) con que se calculó cada una, para que
-  puedas abrirlas y volver a ver su resumen
+  puedas abrirlas y volver a ver su resumen; y cómo llegaste a tu compromiso, si
+  respondes esa pregunta (es opcional)
 - Lo que estabas anotando si saliste sin terminar, por unas horas
 - Los planes que armas en «Planes» (Cooldown Plus) y cuál estás siguiendo
 - Los resultados estimados
 - Para qué usas la app (antes de salir, carreteando o al día siguiente), que
   solo sirve para dejarte el formulario listo
+
+Desde la versión 1.4.0, estos datos se guardan **cifrados**, con una llave que
+crea y custodia tu propio teléfono y que nunca sale de él. Si el teléfono pierde
+esa llave (por ejemplo, al restaurarlo), los datos ya no se pueden abrir: la app
+te lo dice y parte de cero. En los pocos teléfonos donde ese resguardo no está
+disponible, se guardan sin cifrar, dentro del espacio privado de la app.
+
+Además, en *Ajustes → Privacidad en este teléfono* puedes pedir la huella o el
+PIN al abrir la app y taparla en la lista de apps recientes. La huella y el PIN los
+revisa Android: Cooldown solo recibe un sí o un no, y nunca los ve ni los guarda.
 
 Desde la versión 1.4.0, estos datos **no entran en la copia de seguridad de
 Google ni en el traspaso a otro teléfono**. Si cambias de teléfono o desinstalas
@@ -101,7 +112,9 @@ horas se recalculan en tu teléfono con lo que vas anotando. Para mostrarlos, la
 pide el permiso de notificaciones de Android, y puedes negarlo o quitarlo cuando
 quieras desde los ajustes del teléfono. Los avisos se programan y se muestran en
 tu teléfono: no se envía nada a ningún servidor, no usamos notificaciones
-enviadas desde internet y los avisos no llevan cifras de alcohol.
+enviadas desde internet y los avisos no llevan cifras de alcohol. Si enciendes
+«Avisos discretos», dicen solo «Cooldown: tienes un aviso» y no aparecen con el
+teléfono bloqueado.
 
 ## 6. Permisos que la app NO pide
 
